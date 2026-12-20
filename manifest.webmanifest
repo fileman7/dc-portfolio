@@ -1,0 +1,17 @@
+{
+  "name": "DC 실행 체크",
+  "short_name": "DC 체크",
+  "description": "DC 3.9억 12개월 분할매수 실행 체크",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100141",
+  "theme_color": "#100141",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
